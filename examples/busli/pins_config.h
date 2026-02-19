@@ -1,5 +1,7 @@
 #pragma once
 
+#include <secrets.h>
+
 /***********************config*************************/
 #define LCD_USB_QSPI_DREVER   1
 
@@ -7,8 +9,8 @@
 #define TFT_SPI_MODE          SPI_MODE0
 #define TFT_SPI_HOST          SPI2_HOST
 
-#define WIFI_SSID             "xinyuandianzi"
-#define WIFI_PASSWORD         "AA15994823428"
+#define WIFI_SSID             SECRET_SSID
+#define WIFI_PASSWORD         SECRET_PASS
 
 #define WIFI_CONNECT_WAIT_MAX (30 * 1000)
 
